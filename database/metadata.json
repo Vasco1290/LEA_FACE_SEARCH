@@ -1,0 +1,74 @@
+[
+  {
+    "person_id": "person_A",
+    "image": "front.jpeg"
+  },
+  {
+    "person_id": "person_A",
+    "image": "left_angle.jpeg"
+  },
+  {
+    "person_id": "person_A",
+    "image": "low.jpeg"
+  },
+  {
+    "person_id": "person_A",
+    "image": "right_angle.jpeg"
+  },
+  {
+    "person_id": "person_A",
+    "image": "young.jpeg"
+  },
+  {
+    "person_id": "person_B",
+    "image": "blur.jpeg"
+  },
+  {
+    "person_id": "person_B",
+    "image": "front.jpeg"
+  },
+  {
+    "person_id": "person_B",
+    "image": "left_angle.jpeg"
+  },
+  {
+    "person_id": "person_B",
+    "image": "right_angle.jpeg"
+  },
+  {
+    "person_id": "person_C",
+    "image": "front.jpeg"
+  },
+  {
+    "person_id": "person_C",
+    "image": "left angle.jpeg"
+  },
+  {
+    "person_id": "person_C",
+    "image": "low.jpeg"
+  },
+  {
+    "person_id": "person_C",
+    "image": "right_angle.jpeg"
+  },
+  {
+    "person_id": "person_C",
+    "image": "young.jpeg"
+  },
+  {
+    "person_id": "random_1",
+    "image": "front.jpeg"
+  },
+  {
+    "person_id": "random_1",
+    "image": "low.jpeg"
+  },
+  {
+    "person_id": "random_2",
+    "image": "front.jpeg"
+  },
+  {
+    "person_id": "random_2",
+    "image": "side_angle.jpeg"
+  }
+]
